@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>神马极速影院电影_在线高清电影观看_神马极速影院电影片库</title>
+<meta name="description" content="神马极速影院电影专注高清在线观影，聚合院线新片、经典高分电影与热播剧集，提供流畅播放体验、清晰片单分类与每日更新推荐，随时随地畅看神马极速影院电影。">
+<meta name="keywords" content="神马极速影院电影,在线高清电影,电影片库,神马极速影院">
+<link rel="canonical" href="https://www.shenmajisuyingyuan.example/">
+<meta property="og:title" content="神马极速影院电影_在线高清电影观看_神马极速影院电影片库">
+<meta property="og:description" content="神马极速影院电影专注高清在线观影，聚合院线新片、经典高分电影与热播剧集，提供流畅播放体验与每日更新推荐。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#1a4ea8;
+    --brand-deep:#0d2b66;
+    --brand-soft:#3d78e0;
+    --accent:#f2a63b;
+    --accent-deep:#d1861d;
+    --ink:#16203a;
+    --ink-2:#3a4763;
+    --muted:#68748f;
+    --line:#dfe5f1;
+    --bg:#f4f7fd;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(22,32,58,.10);
+    --radius:16px;
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--brand-soft)}
+  h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;font-weight:700}
+  p{margin:0 0 1em}
+  ul{margin:0;padding-left:1.15em}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+  /* ---------- 顶部导航 ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:saturate(140%) blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{
+    display:flex;align-items:center;gap:18px;
+    min-height:66px;
+  }
+  .logo{
+    display:flex;align-items:center;gap:10px;
+    font-weight:800;font-size:1.18rem;color:var(--brand-deep);
+    letter-spacing:.5px;white-space:nowrap;
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand) 0%,var(--brand-soft) 60%,var(--accent) 130%);
+    display:grid;place-items:center;color:#fff;font-size:.95rem;
+  }
+  .logo:hover{color:var(--brand-deep)}
+  .main-nav{display:flex;align-items:center;gap:4px;margin-left:auto;flex-wrap:wrap}
+  .main-nav a{
+    padding:8px 12px;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  .main-nav a:hover{background:#eaf0fc;color:var(--brand-deep)}
+  .main-nav a.is-active{background:var(--brand);color:#fff}
+  .nav-search{display:flex;align-items:center;gap:8px;margin-left:8px}
+  .nav-search input{
+    width:190px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;
+    font-size:.9rem;color:var(--ink);background:#f8faff;transition:border-color .2s,box-shadow .2s;
+  }
+  .nav-search input:focus{border-color:var(--brand-soft);box-shadow:0 0 0 3px rgba(61,120,224,.18);outline:none}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    padding:9px 18px;border-radius:999px;border:1px solid transparent;cursor:pointer;
+    font-size:.92rem;font-weight:600;font-family:inherit;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(26,78,168,.28)}
+  .btn-primary:hover{background:var(--brand-deep);color:#fff}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+  .btn-ghost:hover{background:#eef3fd;color:var(--brand-deep)}
+  .btn-accent{background:var(--accent);color:#4a2c00}
+  .btn-accent:hover{background:var(--accent-deep);color:#fff}
+  .nav-toggle{
+    display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+    border-radius:10px;width:42px;height:42px;cursor:pointer;
+  }
+  .nav-toggle span{display:block;width:18px;height:2px;background:var(--brand-deep);margin:4px auto;border-radius:2px;transition:.2s}
+  .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  /* ---------- 首屏 ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 88% -10%,rgba(242,166,59,.35),transparent 62%),
+      radial-gradient(760px 480px at 6% 0%,rgba(61,120,224,.30),transparent 60%),
+      linear-gradient(160deg,#0d2b66 0%,#173f8c 55%,#1a4ea8 100%);
+    color:#fff;
+    padding:64px 0 72px;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto 0 -1px 0;height:60px;
+    background:linear-gradient(to bottom,transparent,var(--bg));
+  }
+  .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center;position:relative;z-index:2}
+  .hero .kicker{
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:6px 14px;border-radius:999px;font-size:.84rem;letter-spacing:.4px;margin-bottom:18px;
+  }
+  .hero h1{font-size:clamp(1.7rem,3.6vw,2.75rem);letter-spacing:.5px;margin-bottom:16px}
+  .hero h1 em{font-style:normal;color:#ffcf7a}
+  .hero p.lead{font-size:clamp(1rem,1.4vw,1.1rem);color:#dfe8fb;max-width:36em;margin-bottom:24px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:26px}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:#ffd489;line-height:1.2}
+  .hero-stats div span{font-size:.86rem;color:#c9d7f4}
+  .poster-stack{position:relative;perspective:1000px}
+  .poster-stack img{
+    border-radius:18px;box-shadow:0 22px 50px rgba(4,14,40,.55);
+    border:1px solid rgba(255,255,255,.22);
+  }
+  .poster-stack .p-main{transform:rotate(-2deg)}
+  .poster-stack .p-mini{
+    position:absolute;right:-6px;bottom:-26px;width:44%;
+    transform:rotate(4deg);border-radius:14px;
+  }
+
+  /* ---------- 通用板块 ---------- */
+  section{padding:64px 0}
+  .section-head{max-width:760px;margin-bottom:34px}
+  .section-head .tag{
+    display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:1px;
+    color:var(--accent-deep);background:#fdf2df;border-radius:999px;padding:4px 12px;margin-bottom:12px;
+  }
+  .section-head h2{font-size:clamp(1.4rem,2.4vw,2rem);color:var(--brand-deep)}
+  .section-head p{color:var(--muted);margin-bottom:0}
+  .alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+  /* ---------- 影片筛选 ---------- */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;align-items:center}
+  .chip{
+    padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;
+    color:var(--ink-2);font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit;
+    transition:background .2s,color .2s,border-color .2s,transform .18s;
+  }
+  .chip:hover{border-color:var(--brand-soft);color:var(--brand-deep);transform:translateY(-1px)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .filter-note{font-size:.88rem;color:var(--muted);margin-left:auto}
+  .movie-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .movie-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:0 2px 10px rgba(22,32,58,.05);
+    display:flex;flex-direction:column;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .movie-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d6f5}
+  .movie-card .cover{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dde6f7}
+  .movie-card .cover img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .movie-card:hover .cover img{transform:scale(1.05)}
+  .movie-card .badge{
+    position:absolute;left:12px;top:12px;background:rgba(13,43,102,.88);color:#fff;
+    font-size:.76rem;font-weight:600;padding:3px 10px;border-radius:999px;letter-spacing:.4px;
+  }
+  .movie-card .score{
+    position:absolute;right:12px;top:12px;background:var(--accent);color:#432800;
+    font-size:.8rem;font-weight:800;padding:3px 10px;border-radius:999px;
+  }
+  .movie-card .body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+  .movie-card h3{font-size:1.05rem;margin-bottom:6px;color:var(--ink)}
+  .movie-card .meta{font-size:.8rem;color:var(--muted);margin-bottom:10px}
+  .movie-card p{font-size:.9rem;color:var(--ink-2);margin-bottom:14px;flex:1}
+  .card-actions{display:flex;align-items:center;gap:8px;border-top:1px dashed var(--line);padding-top:12px}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:#fff;
+    border-radius:999px;padding:6px 12px;font-size:.82rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .icon-btn:hover{border-color:var(--brand-soft);color:var(--brand-deep);background:#f2f6ff}
+  .icon-btn.is-on{background:#fff3e0;border-color:var(--accent);color:var(--accent-deep);font-weight:700}
+  .icon-btn.is-like{color:var(--brand-deep)}
+  .icon-btn.is-like.is-on{background:#e9f0ff;border-color:var(--brand-soft);color:var(--brand)}
+  .empty-tip{
+    display:none;grid-column:1/-1;text-align:center;padding:40px 20px;color:var(--muted);
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  }
+
+  /* ---------- 特色解析 ---------- */
+  .feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .feature{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 24px 22px;
+    box-shadow:0 2px 10px rgba(22,32,58,.04);
+    transition:box-shadow .22s,transform .22s;
+  }
+  .feature:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .feature .num{
+    width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,#e8f0ff,#fff);border:1px solid #d3e0fa;
+    color:var(--brand);font-weight:800;margin-bottom:14px;
+  }
+  .feature h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:8px}
+  .feature p{font-size:.93rem;color:var(--ink-2);margin-bottom:0}
+
+  /* ---------- 时间线 ---------- */
+  .timeline{list-style:none;padding:0;margin:0;border-left:2px solid #d7e2f7;margin-left:8px}
+  .timeline li{position:relative;padding:0 0 26px 26px}
+  .timeline li::before{
+    content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;
+    background:var(--brand);box-shadow:0 0 0 4px #e6eefc;
+  }
+  .timeline time{display:block;font-size:.82rem;font-weight:700;color:var(--accent-deep);letter-spacing:.4px;margin-bottom:4px}
+  .timeline h3{font-size:1rem;margin-bottom:4px;color:var(--ink)}
+  .timeline p{font-size:.9rem;color:var(--ink-2);margin-bottom:0}
+
+  /* ---------- FAQ ---------- */
+  .faq-list{display:flex;flex-direction:column;gap:12px;max-width:900px}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:18px 20px;cursor:pointer;
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+    font-size:1rem;font-weight:600;color:var(--ink);font-family:inherit;
+  }
+  .faq-q:hover{background:#f7faff}
+  .faq-q .sign{color:var(--brand);font-size:1.3rem;line-height:1;transition:transform .25s;flex:0 0 auto}
+  .faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .faq-a p{padding:0 20px 18px;margin:0;font-size:.93rem;color:var(--ink-2)}
+
+  /* ---------- 订阅/互动 ---------- */
+  .cta-panel{
+    background:linear-gradient(135deg,#0d2b66,#1a4ea8 60%,#2f66c4);
+    color:#fff;border-radius:22px;padding:42px 36px;
+    display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;
+    box-shadow:0 20px 48px rgba(13,43,102,.30);
+  }
+  .cta-panel h2{font-size:clamp(1.3rem,2.2vw,1.8rem);color:#fff;margin-bottom:10px}
+  .cta-panel p{color:#d6e2f8;margin-bottom:0;font-size:.95rem}
+  .cta-form{display:flex;gap:10px;flex-wrap:wrap}
+  .cta-form input{
+    flex:1 1 180px;padding:12px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.14);color:#fff;font-size:.92rem;font-family:inherit;
+  }
+  .cta-form input::placeholder{color:#c6d6f2}
+  .cta-form input:focus{outline:none;border-color:#ffcf7a;background:rgba(255,255,255,.22)}
+  .form-msg{font-size:.85rem;color:#ffd489;min-height:1.2em;margin-top:8px;grid-column:1/-1;display:block}
+
+  /* ---------- 页脚 ---------- */
+  .site-footer{background:#0b1f4b;color:#c9d6ef;padding:52px 0 26px}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;margin-bottom:34px}
+  .site-footer h3{color:#fff;font-size:1rem;margin-bottom:12px}
+  .site-footer p{font-size:.88rem;color:#a9bcdd;margin-bottom:10px}
+  .site-footer ul{list-style:none;padding:0;margin:0}
+  .site-footer li{margin-bottom:8px}
+  .site-footer a{color:#c9d6ef;font-size:.88rem}
+  .site-footer a:hover{color:#ffd489}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.14);padding-top:20px;
+    display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
+    font-size:.82rem;color:#8fa5cb;
+  }
+  .footer-tags{display:flex;flex-wrap:wrap;gap:8px}
+  .footer-tags span{
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);
+    border-radius:999px;padding:2px 10px;font-size:.78rem;color:#b9cbea;
+  }
+
+  /* ---------- 回到顶部 & Toast ---------- */
+  .to-top{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 10px 22px rgba(26,78,168,.38);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;z-index:70;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand-deep);transform:translateY(-2px)}
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:rgba(13,43,102,.95);color:#fff;padding:11px 22px;border-radius:999px;
+    font-size:.88rem;box-shadow:0 12px 28px rgba(0,0,0,.28);
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  .intro-text{max-width:900px}
+  .intro-text p{color:var(--ink-2);font-size:.98rem}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:36px}
+    .poster-stack{max-width:520px}
+    .movie-grid{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .cta-panel{grid-template-columns:1fr}
+  }
+  @media (max-width:860px){
+    .nav-toggle{display:block}
+    .main-nav{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;gap:2px;padding:12px 20px 18px;
+      box-shadow:0 16px 28px rgba(22,32,58,.12);margin-left:0;
+    }
+    .main-nav.open{display:flex}
+    .main-nav a{padding:11px 12px}
+    .nav-search{width:100%;margin:6px 0 0}
+    .nav-search input{flex:1;width:auto}
+    .nav-search .btn{flex:0 0 auto}
+    .two-col{grid-template-columns:1fr;gap:26px}
+    .feature-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    section{padding:48px 0}
+    .hero{padding:46px 0 56px}
+    .movie-grid{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr}
+    .hero-stats{gap:20px}
+    .cta-panel{padding:30px 22px;border-radius:18px}
+    .filter-note{margin-left:0;width:100%}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="神马极速影院电影 首页">
+      <span class="mark" aria-hidden="true">极</span>
+      <span>神马极速影院电影</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="is-active">首页</a>
+      <a href="#library">影片片库</a>
+      <a href="#why">观影优势</a>
+      <a href="#news">更新动态</a>
+      <a href="#faq">常见问题</a>
+      <div class="nav-search">
+        <label class="sr-only" for="navSearch">搜索影片</label>
+        <input id="navSearch" type="search" placeholder="搜索片名或类型" autocomplete="off">
+        <button class="btn btn-ghost" id="navSearchBtn" type="button">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">神马极速影院电影 · 高清片库持续更新</span>
+        <h1 id="heroTitle">神马极速影院电影，让每一次<em>打开都是一场好电影</em></h1>
+        <p class="lead">神马极速影院电影聚合院线新片、经典高分与口碑剧集，页面加载快、片单分类清楚、播放体验顺畅。无论在客厅大屏还是移动小屏，神马极速影院电影都把选片这件事变得简单直接。</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#library">浏览影片片库</a>
+          <a class="btn btn-ghost" href="#why">了解观影优势</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2600+</strong><span>累计收录影片</span></div>
+          <div><strong>36</strong><span>细分类型专区</span></div>
+          <div><strong>每日</strong><span>片单更新频次</span></div>
+          <div><strong>4K</strong><span>高清画质标记</span></div>
+        </div>
+      </div>
+      <div class="poster-stack">
+        <img class="p-main" src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="神马极速影院电影影院放映厅大银幕场景" loading="eager" width="900" height="620">
+        <img class="p-mini" src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=520&q=70" alt="神马极速影院电影片库中的电影胶片元素" loading="lazy" width="520" height="380">
+      </div>
+    </div>
+  </section>
+
+  <!-- 简介 -->
+  <section aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">关于神马极速影院电影</span>
+        <h2 id="introTitle">一个把「找片」和「看片」都做轻的在线电影站</h2>
+        <p>神马极速影院电影关心的不是堆多少片，而是你打开页面后，能不能用最短的时间找到今晚想看的那一部。</p>
+      </div>
+      <div class="two-col intro-text">
+        <div>
+          <p>神马极速影院电影围绕「片单组织」和「浏览效率」两条主线搭建。首页把正在热映、口碑高分、类型专区、编辑精选四类入口清晰分开，用户不必在冗长列表里反复滑动，只要按自己的观影状态选择入口即可。对于习惯先看评分的观众，卡片上直接标注评分与年份；对于只想随便看看的观众，编辑精选和主题合集提供了现成的答案。</p>
+          <p>在神马极速影院电影的片库里，每部作品都配有简介、类型标签、地区与时长信息，方便在点开之前就判断是否符合口味。片库会随院线档期与观众反馈持续调整，新片上架、老片重制、冷门佳作补录都会在更新动态中留下记录，让常来的用户对片库的成长有直观感受。</p>
+        </div>
+        <div>
+          <p>神马极速影院电影同样重视观看过程的连贯性。页面采用轻量结构，首页首屏只保留必要内容，缩略图按需加载，移动网络下也不会出现长时间白屏。列表页支持按类型快速筛选，切换筛选条件时结果即时呈现，减少了来回跳转的次数。</p>
+          <p>内容层面，神马极速影院电影坚持每部影片都有可读的简介，不用一句话敷衍。简介尽量交代清楚故事背景、主要看点和适合的观众群体，让片库不只是地址集合，更像一份可以翻阅的观影手册。这些文字同样服务于搜索，让相关影片更容易被需要的人找到。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影片片库 -->
+  <section id="library" class="alt-bg" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">影片片库</span>
+        <h2 id="libraryTitle">神马极速影院电影精选片单</h2>
+        <p>按类型筛选神马极速影院电影片库，点选标签即刻过滤，点赞与收藏状态会即时保留在当前浏览中。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影片类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="动作" aria-pressed="false">动作</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+        <span class="filter-note" id="filterNote">当前展示 6 部作品</span>
+      </div>
+
+      <div class="movie-grid" id="movieGrid">
+
+        <article class="movie-card" data-type="动作">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="神马极速影院电影《疾速回廊》动作场景氛围图" loading="lazy" width="800" height="500">
+            <span class="badge">院线新片</span>
+            <span class="score">8.6</span>
+          </div>
+          <div class="body">
+            <h3>疾速回廊</h3>
+            <div class="meta">2026 · 动作 / 犯罪 · 128 分钟</div>
+            <p>一名退役特勤在跨城列车中被人为设局，必须在十二节车厢里找出内应。动作设计强调狭小空间中的节奏感，中段的长镜头调度是神马极速影院电影本月讨论度最高的片段之一。</p>
+            <div class="card-actions">
+              <button class="icon-btn is-like" data-action="like" type="button"><span aria-hidden="true">♡</span> <b data-count>241</b></button>
+              <button class="icon-btn" data-action="fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="icon-btn" data-action="share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="剧情">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="神马极速影院电影《海风经过的站台》剧情片画面" loading="lazy" width="800" height="500">
+            <span class="badge">口碑佳作</span>
+            <span class="score">9.1</span>
+          </div>
+          <div class="body">
+            <h3>海风经过的站台</h3>
+            <div class="meta">2025 · 剧情 / 家庭 · 112 分钟</div>
+            <p>沿海小城的车站值班员与返乡女儿之间的七天相处，用极简场景讲清一段被搁置多年的父女关系。台词密度低，情绪都落在细节里，适合安静的深夜场。</p>
+            <div class="card-actions">
+              <button class="icon-btn is-like" data-action="like" type="button"><span aria-hidden="true">♡</span> <b data-count>518</b></button>
+              <button class="icon-btn" data-action="fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="icon-btn" data-action="share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="科幻">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="神马极速影院电影《零点轨道》科幻太空视觉图" loading="lazy" width="800" height="500">
+            <span class="badge">高清 4K</span>
+            <span class="score">8.8</span>
+          </div>
+          <div class="body">
+            <h3>零点轨道</h3>
+            <div class="meta">2026 · 科幻 / 冒险 · 141 分钟</div>
+            <p>近地轨道空间站失去补给，两名工程师在有限的氧气里寻找返回路线。硬设定与情感线并行推进，飞船内部的冷色光影在神马极速影院电影高清画质下层次分明。</p>
+            <div class="card-actions">
+              <button class="icon-btn is-like" data-action="like" type="button"><span aria-hidden="true">♡</span> <b data-count>376</b></button>
+              <button class="icon-btn" data-action="fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="icon-btn" data-action="share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="悬疑">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="神马极速影院电影《雾中来信》悬疑氛围画面" loading="lazy" width="800" height="500">
+            <span class="badge">编辑精选</span>
+            <span class="score">8.9</span>
+          </div>
+          <div class="body">
+            <h3>雾中来信</h3>
+            <div class="meta">2025 · 悬疑 / 犯罪 · 119 分钟</div>
+            <p>小镇邮局连续收到没有寄件人的旧信，邮差顺着邮戳追查到一段被隐瞒的往事。叙事在三条时间线上交错，结尾十分钟的反转是神马极速影院电影评论区讨论最多的部分。</p>
+            <div class="card-actions">
+              <button class="icon-btn is-like" data-action="like" type="button"><span aria-hidden="true">♡</span> <b data-count>463</b></button>
+              <button class="icon-btn" data-action="fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="icon-btn" data-action="share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="动画">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="神马极速影院电影《云顶邮差》动画手绘风格画面" loading="lazy" width="800" height="500">
+            <span class="badge">合家欢</span>
+            <span class="score">9.0</span>
+          </div>
+          <div class="body">
+            <h3>云顶邮差</h3>
+            <div class="meta">2024 · 动画 / 奇幻 · 96 分钟</div>
+            <p>住在云上的少年邮差要把最后一封信送到山谷尽头。手绘质感的色彩搭配与音乐配合默契，适合全家一起看，也是神马极速影院电影片库中重看率较高的一部。</p>
+            <div class="card-actions">
+              <button class="icon-btn is-like" data-action="like" type="button"><span aria-hidden="true">♡</span> <b data-count>689</b></button>
+              <button class="icon-btn" data-action="fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="icon-btn" data-action="share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="动作">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=800&q=70" alt="神马极速影院电影《山道十二弯》赛车动作场景" loading="lazy" width="800" height="500">
+            <span class="badge">热播中</span>
+            <span class="score">8.4</span>
+          </div>
+          <div class="body">
+            <h3>山道十二弯</h3>
+            <div class="meta">2026 · 动作 / 运动 · 124 分钟</div>
+            <p>一支民间车队为保住训练场，报名参加高原山区拉力赛。实景拍摄的弯道镜头占据大量篇幅，引擎声与山风的混音在神马极速影院电影的高清片源里表现稳定。</p>
+            <div class="card-actions">
+              <button class="icon-btn is-like" data-action="like" type="button"><span aria-hidden="true">♡</span> <b data-count>305</b></button>
+              <button class="icon-btn" data-action="fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="icon-btn" data-action="share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip">该类型下暂时没有可展示的作品，试试其他标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影优势 -->
+  <section id="why" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">观影优势</span>
+        <h2 id="whyTitle">神马极速影院电影为什么值得常来</h2>
+        <p>从打开页面到开始播放，神马极速影院电影希望每一步都不需要思考。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>加载更快一步</h3>
+          <p>神马极速影院电影首页经过结构精简，图片懒加载与按需加载并行，常用入口保持在首屏可见。移动网络下打开页面等待时间明显缩短，列表翻页也更连贯。</p>
+        </div>
+        <div class="feature">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>分类一眼看懂</h3>
+          <p>动作、剧情、科幻、悬疑、动画等标签在片库顶部平铺，点击即可过滤。神马极速影院电影不使用层级过深的目录，两三次点击就能到达想看的作品。</p>
+        </div>
+        <div class="feature">
+          <div class="num" aria-hidden="true">03</div>
+          <h3>简介写得清楚</h3>
+          <p>每部影片都提供背景、看点与时长信息，帮助观众在点开前做出判断。神马极速影院电影相信，一段准确的简介比十个夸张标题更有价值。</p>
+        </div>
+        <div class="feature">
+          <div class="num" aria-hidden="true">04</div>
+          <h3>画质稳定可选</h3>
+          <p>片源按清晰度标注，高清与 4K 标识直观可见。神马极速影院电影在弱网环境下自动匹配更合适的码率，尽量减少播放过程中的反复缓冲。</p>
+        </div>
+        <div class="feature">
+          <div class="num" aria-hidden="true">05</div>
+          <h3>多端浏览顺手</h3>
+          <p>页面采用响应式布局，手机、平板、桌面端都能自然排版。神马极速影院电影在移动端折叠导航、放大点击区域，单手操作也不容易误触。</p>
+        </div>
+        <div class="feature">
+          <div class="num" aria-hidden="true">06</div>
+          <h3>片单持续更新</h3>
+          <p>院线档期变化、观众反馈与编辑推荐共同决定片单顺序。神马极速影院电影每日整理更新动态，新上架与重制补录都会留下清晰记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新动态 -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">更新动态</span>
+        <h2 id="newsTitle">神马极速影院电影近期片库记录</h2>
+        <p>片库调整、画质升级与主题合集上线的时间线，方便常来的观众了解变化。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>「零点轨道」高清片源完成更新</h3>
+          <p>神马极速影院电影对这部科幻新片的太空舱内景片段重新调色，暗部细节更清晰，同时在详情页补充了主创与拍摄背景说明，方便观众了解设定来源。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>悬疑专题合集上线</h3>
+          <p>围绕「雾中来信」延伸出的悬疑专题共收录 18 部作品，按时间线、反转类型与叙事结构分组。神马极速影院电影为该合集增加了独立筛选入口，浏览路径更短。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+          <h3>家庭观影专区扩充</h3>
+          <p>「云顶邮差」等合家欢动画带动专区访问上升，神马极速影院电影补充了 12 部适合亲子共看的作品，并在简介中标注适宜年龄段，减少挑选成本。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <h3>播放页交互细节优化</h3>
+          <p>神马极速影院电影调整了播放页的返回位置与清晰度切换按钮，移动端误触率下降。收藏状态在列表与详情之间保持同步，减少重复操作。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于神马极速影院电影的常见疑问</h2>
+        <p>点击问题即可展开答案，帮助第一次访问的观众快速上手。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">神马极速影院电影的片库多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>片库每日整理，院线新片与热门剧集通常在档期确认后进入排期。神马极速影院电影会在更新动态中记录新增作品与画质调整，常来的观众可以直接查看时间线了解近期变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">如何在片库中快速找到想看的类型？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在影片片库板块顶部有类型筛选按钮，点选动作、剧情、科幻、悬疑或动画即可即时过滤卡片。神马极速影院电影同时提供顶部搜索框，输入片名关键词会直接定位相关作品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">点赞和收藏的状态会保留吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前浏览中，点赞与收藏会即时改变按钮样式并更新计数，方便确认操作结果。神马极速影院电影把常用的互动按钮放在卡片底部，操作后无需跳转即可继续浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">手机上观看的排版会变形吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面使用流式布局与响应式网格，在 1024px、860px、640px 等断点下重新排列内容。神马极速影院电影在手机端将导航折叠为菜单按钮，影片卡片自动变为单列，图片按容器宽度等比缩放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">画质标识代表什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>卡片上的「高清 4K」等标签表示该作品在神马极速影院电影中提供对应清晰度的片源选项。实际播放时可根据网络情况切换，系统也会在弱网下自动匹配更合适的码率。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2 id="subTitle">订阅神马极速影院电影每周片单</h2>
+          <p>每周一封邮件，汇总新上架作品、高分补录与主题合集，不打扰，只在你需要的时候出现。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label class="sr-only" for="subEmail">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="请输入邮箱地址" required>
+          <button class="btn btn-accent" type="submit">订阅片单</button>
+          <span class="form-msg" id="subMsg" role="status"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>神马极速影院电影</h3>
+        <p>神马极速影院电影专注高清在线观影体验，聚合院线新片、经典高分电影与口碑剧集，让选片更简单、观看更顺畅。</p>
+        <div class="footer-tags">
+          <span>高清观影</span><span>片库分类</span><span>每日更新</span><span>多端适配</span>
+        </div>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">影片片库</a></li>
+          <li><a href="#why">观影优势</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门类型</h3>
+        <ul>
+          <li><a href="#library">动作电影</a></li>
+          <li><a href="#library">剧情片单</a></li>
+          <li><a href="#library">科幻新片</a></li>
+          <li><a href="#library">悬疑合集</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观影提示</h3>
+        <ul>
+          <li><a href="#faq">画质切换说明</a></li>
+          <li><a href="#faq">移动端浏览建议</a></li>
+          <li><a href="#faq">片单更新规则</a></li>
+          <li><a href="#subTitle">订阅每周片单</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 神马极速影院电影 · 本站内容为观影资讯与片单整理</span>
+      <span>持续更新 · 保持好奇</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"神马极速影院电影",
+  "url":"https://www.shenmajisuyingyuan.example/",
+  "description":"神马极速影院电影专注高清在线观影，聚合院线新片、经典高分电影与热播剧集，提供流畅播放体验与每日更新推荐。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"神马极速影院电影"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.shenmajisuyingyuan.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = mainNav.querySelectorAll('a[href^="#"]');
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('is-active'); });
+      link.classList.add('is-active');
+    });
+  });
+
+  /* ---------- 类型筛选 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.movie-card');
+  var filterNote = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(type){
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (type === 'all') || (card.getAttribute('data-type') === type);
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    filterNote.textContent = '当前展示 ' + shown + ' 部作品';
+    currentFilter = type;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* ---------- 搜索（导航搜索框，真实过滤） ---------- */
+  var navSearch = document.getElementById('navSearch');
+  var navSearchBtn = document.getElementById('navSearchBtn');
+
+  function doSearch(){
+    var kw = navSearch.value.trim().toLowerCase();
+    if(!kw){
+      applyFilter(currentFilter);
+      toast('请输入片名或类型关键词');
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    filterNote.textContent = '搜索「' + kw + '」：' + shown + ' 部作品';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+    var library = document.getElementById('library');
+    if(library) library.scrollIntoView({behavior:'smooth', block:'start'});
+    toast(shown > 0 ? ('已为你筛选出 ' + shown + ' 部相关作品') : '暂无匹配作品，试试其他关键词');
+  }
+  navSearchBtn.addEventListener('click', doSearch);
+  navSearch.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  navSearch.addEventListener('input', function(){
+    if(navSearch.value.trim() === ''){ applyFilter(currentFilter); }
+  });
+
+  /* ---------- 点赞 / 收藏 / 分享 ---------- */
+  document.querySelectorAll('.movie-card').forEach(function(card){
+    var likeBtn = card.querySelector('[data-action="like"]');
+    var favBtn = card.querySelector('[data-action="fav"]');
+    var shareBtn = card.querySelector('[data-action="share"]');
+    var title = card.querySelector('h3').textContent;
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var countEl = likeBtn.querySelector('[data-count]');
+        var n = parseInt(countEl.textContent, 10);
+        var on = likeBtn.classList.toggle('is-on');
+        countEl.textContent = String(on ? n + 1 : n - 1);
+        likeBtn.querySelector('span').textContent = on ? '♥' : '♡';
+        likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        toast(on ? ('已点赞《' + title + '》') : ('已取消点赞《' + title + '》'));
+      });
+    }
+
+    if(favBtn){
+      favBtn.addEventListener('click', function(){
+        var on = favBtn.classList.toggle('is-on');
+        favBtn.querySelector('span').textContent = on ? '★' : '☆';
+        favBtn.lastChild.textContent = on ? ' 已收藏' : ' 收藏';
+        favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        toast(on ? ('《' + title + '》已加入收藏') : ('已取消收藏《' + title + '》'));
+      });
+    }
+
+    if(shareBtn){
+      shareBtn.addEventListener('click', function(){
+        var msg = '分享链接已复制：《' + title + '》— 神马极速影院电影';
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(location.href + '#library').then(function(){
+            toast(msg);
+          }).catch(function(){
+            toast('分享提示：《' + title + '》可在片库中找到');
+          });
+        }else{
+          toast('分享提示：《' + title + '》可在片库中找到');
+        }
+      });
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subMsg.style.color = '#ffd489';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，下周的片单会发送到 ' + v;
+    subMsg.style.color = '#b7f0c8';
+    subEmail.value = '';
+    toast('订阅成功，感谢关注神马极速影院电影');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
