@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wow窝窝炮网站_窝窝炮品牌官网_窝窝炮潮玩互动社区</title>
+<meta name="description" content="wow窝窝炮网站是窝窝炮品牌官方平台，聚合窝窝炮潮玩互动玩法、活动资讯、玩家社区与线下体验，为年轻人提供有趣、好玩、可信赖的潮玩互动服务。">
+<meta name="keywords" content="wow窝窝炮网站,窝窝炮品牌,窝窝炮潮玩,窝窝炮互动社区">
+<meta name="author" content="wow窝窝炮网站">
+<meta property="og:title" content="wow窝窝炮网站_窝窝炮品牌官网_窝窝炮潮玩互动社区">
+<meta property="og:description" content="wow窝窝炮网站汇聚窝窝炮潮玩互动玩法、活动资讯与玩家社区，打造年轻人都爱逛的潮玩互动阵地。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4a3aff;
+  --brand-2:#ff5c8a;
+  --brand-3:#14c9a8;
+  --ink:#191a2e;
+  --ink-2:#4b4d68;
+  --line:#e3e4f2;
+  --bg:#f6f6fe;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(74,58,255,.10);
+  --shadow-hover:0 18px 44px rgba(74,58,255,.20);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4vw,2.8rem);}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.section{padding:clamp(48px,7vw,86px) 0;}
+.section-head{max-width:760px;margin-bottom:34px;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;
+  color:var(--brand);font-weight:700;text-transform:uppercase;
+  background:rgba(74,58,255,.09);padding:5px 14px;border-radius:999px;margin-bottom:12px;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;cursor:pointer;
+  background:var(--brand);color:#fff;border:none;border-radius:999px;
+  padding:12px 26px;font-size:1rem;font-weight:600;transition:.25s;
+  font-family:inherit;
+}
+.btn:hover{background:#372bd6;transform:translateY(-2px);box-shadow:var(--shadow-hover);text-decoration:none;}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand);}
+.btn.ghost:hover{background:var(--brand);color:#fff;}
+.btn.small{padding:8px 18px;font-size:.9rem;}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:3px;}
+
+/* ===== Header ===== */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.logo{font-size:1.35rem;font-weight:800;color:var(--ink);letter-spacing:.01em;text-decoration:none;}
+.logo span{color:var(--brand);}
+.logo:hover{text-decoration:none;}
+nav.main-nav ul{display:flex;list-style:none;gap:4px;margin:0;padding:0;}
+nav.main-nav a{
+  color:var(--ink-2);font-weight:600;font-size:.95rem;padding:8px 13px;border-radius:10px;
+  transition:.2s;display:inline-block;
+}
+nav.main-nav a:hover{color:var(--brand);background:rgba(74,58,255,.08);text-decoration:none;}
+.nav-actions{display:flex;align-items:center;gap:10px;}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  width:44px;height:44px;font-size:1.4rem;cursor:pointer;line-height:1;
+}
+
+/* ===== Hero ===== */
+.hero{
+  background:linear-gradient(135deg,#efeefe 0%,#f6f6fe 40%,#ffeef4 100%);
+  overflow:hidden;position:relative;
+}
+.hero::before{
+  content:"";position:absolute;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,92,138,.20),transparent 70%);
+  top:-140px;right:-100px;
+}
+.hero::after{
+  content:"";position:absolute;width:360px;height:360px;border-radius:50%;
+  background:radial-gradient(circle,rgba(20,201,168,.16),transparent 70%);
+  bottom:-160px;left:-120px;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;
+  padding:clamp(42px,7vw,88px) 0;position:relative;z-index:1;
+}
+.hero h1 .hl{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:1.08rem;max-width:34em;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px;}
+.hero-stats{display:flex;gap:30px;margin-top:34px;flex-wrap:wrap;}
+.hero-stats .num{font-size:1.7rem;font-weight:800;color:var(--brand);line-height:1.2;}
+.hero-stats .label{font-size:.86rem;color:var(--ink-2);}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:26px;box-shadow:0 24px 60px rgba(74,58,255,.22);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.badge-float{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;border-radius:16px;
+  padding:12px 18px;box-shadow:var(--shadow);display:flex;align-items:center;gap:10px;
+  font-weight:700;font-size:.9rem;
+}
+.badge-float .dot{width:10px;height:10px;border-radius:50%;background:var(--brand-3);}
+
+/* ===== Cards grid ===== */
+.grid{display:grid;gap:24px;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;transition:.28s;position:relative;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(74,58,255,.35);}
+.card h3{margin-top:0;}
+.card .icon{
+  width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  font-size:1.4rem;margin-bottom:16px;background:rgba(74,58,255,.10);color:var(--brand);
+}
+.card.accent-2 .icon{background:rgba(255,92,138,.12);color:var(--brand-2);}
+.card.accent-3 .icon{background:rgba(20,201,168,.14);color:#0b9d84;}
+
+/* ===== Feature / about ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;}
+.about-grid img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.check-list{list-style:none;padding:0;margin:0;}
+.check-list li{
+  padding-left:32px;position:relative;margin-bottom:12px;color:var(--ink-2);
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand-3);font-weight:800;
+  background:rgba(20,201,168,.14);border-radius:50%;width:22px;height:22px;
+  display:flex;align-items:center;justify-content:center;font-size:.8rem;margin-top:3px;
+}
+
+/* ===== Filters / news ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;}
+.chip{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:8px 18px;font-size:.9rem;font-weight:600;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:10px;margin-bottom:24px;flex-wrap:wrap;}
+.search-box input{
+  flex:1;min-width:200px;padding:12px 18px;border-radius:999px;border:1px solid var(--line);
+  font-size:1rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:transparent;}
+#newsGrid{grid-template-columns:repeat(3,1fr);}
+.news-card{display:flex;flex-direction:column;}
+.news-card .tag{
+  font-size:.78rem;font-weight:700;color:var(--brand-2);background:rgba(255,92,138,.12);
+  padding:4px 12px;border-radius:999px;align-self:flex-start;margin-bottom:12px;
+}
+.news-card time{font-size:.82rem;color:#8b8da6;margin-top:auto;padding-top:14px;}
+.empty-tip{
+  display:none;text-align:center;padding:40px 16px;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ===== Community / interactions ===== */
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;margin-bottom:20px;
+}
+.post-head{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+.avatar{
+  width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;
+}
+.post-head .name{font-weight:700;color:var(--ink);}
+.post-head .meta{font-size:.8rem;color:#8b8da6;}
+.post-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;}
+.pill-btn{
+  display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:7px 16px;font-size:.88rem;cursor:pointer;
+  transition:.2s;font-family:inherit;font-weight:600;
+}
+.pill-btn:hover{border-color:var(--brand);color:var(--brand);}
+.pill-btn.active{background:rgba(255,92,138,.12);border-color:var(--brand-2);color:var(--brand-2);}
+.pill-btn.collected{background:rgba(20,201,168,.14);border-color:#0b9d84;color:#0b9d84;}
+.comment-box{
+  display:none;margin-top:16px;padding-top:16px;border-top:1px dashed var(--line);
+}
+.comment-box.open{display:block;}
+.comment-box p{background:var(--bg);border-radius:12px;padding:12px 16px;font-size:.92rem;}
+
+/* ===== FAQ ===== */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;font-family:inherit;
+}
+.faq-q .plus{font-size:1.3rem;color:var(--brand);transition:.25s;flex:0 0 auto;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 22px;}
+.faq-a p{padding-bottom:18px;margin:0;}
+.faq-item.open .faq-a{max-height:340px;}
+
+/* ===== CTA ===== */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),#7a3dff 55%,var(--brand-2));
+  border-radius:26px;color:#fff;padding:clamp(34px,5vw,60px);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;
+}
+.cta-band h2{color:#fff;margin-bottom:8px;}
+.cta-band p{color:rgba(255,255,255,.88);margin:0;}
+.cta-band .btn{background:#fff;color:var(--brand);}
+.cta-band .btn:hover{background:#f0efff;}
+
+/* ===== Footer ===== */
+footer.site-footer{
+  background:#14152a;color:#c9cbe0;padding:clamp(40px,6vw,64px) 0 26px;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:34px;}
+footer.site-footer h4{color:#fff;font-size:1rem;margin-bottom:16px;}
+footer.site-footer a{color:#c9cbe0;display:block;margin-bottom:9px;font-size:.92rem;}
+footer.site-footer a:hover{color:#fff;text-decoration:none;}
+footer.site-footer p{color:#9a9cb8;font-size:.92rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;
+  font-size:.85rem;color:#8a8cab;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+}
+
+/* ===== Back to top & toast ===== */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:50px;height:50px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.3rem;cursor:pointer;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#191a2e;color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:36px;}
+  .hero-visual{max-width:560px;}
+  .grid-3,#newsGrid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:12px 4vw 20px;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:2px;}
+  nav.main-nav a{display:block;padding:12px 14px;font-size:1rem;}
+  .menu-toggle{display:block;}
+  .nav-actions .btn{display:none;}
+  .grid-3,.grid-2,#newsGrid{grid-template-columns:1fr;}
+  .about-grid{grid-template-columns:1fr;gap:28px;}
+  .hero-stats{gap:22px;}
+  .hero-stats .num{font-size:1.4rem;}
+  .cta-band{flex-direction:column;text-align:center;align-items:stretch;}
+  .footer-grid{grid-template-columns:1fr;gap:26px;}
+  .badge-float{left:8px;bottom:8px;font-size:.8rem;padding:9px 14px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">wow<span>窝窝炮</span>网站</a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于窝窝炮</a></li>
+        <li><a href="#play">玩法体验</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#community">玩家社区</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn small" href="#contact">预约体验</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">WOW · 窝窝炮官方平台</span>
+        <h1>wow窝窝炮网站，<span class="hl">把快乐窝在一起</span></h1>
+        <p class="lead">wow窝窝炮网站是窝窝炮品牌的官方线上阵地，围绕潮玩互动、轻竞技玩法与城市玩家社群，持续输出有趣、有料、可参与的内容。在这里，你能第一时间了解窝窝炮新品玩法、参与线下窝窝炮挑战赛、结识同城玩伴，也能用最轻松的方式加入这场属于年轻人的互动狂欢。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#play">探索玩法</a>
+          <a class="btn ghost" href="#community">进入社区</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="num">36+</div><div class="label">城市互动站点</div></div>
+          <div><div class="num">128万</div><div class="label">累计参与人次</div></div>
+          <div><div class="num">4.9</div><div class="label">玩家口碑评分</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="年轻人在窝窝炮线下互动现场一起玩闹的欢乐场景" width="900" height="675" loading="eager">
+        <div class="badge-float"><span class="dot"></span>本周窝窝炮挑战赛报名中</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">关于窝窝炮</span>
+        <h2>一个把“窝”变成社交理由的潮玩品牌</h2>
+        <p>窝窝炮诞生于城市青年对“随时开窝”的向往。我们不追求复杂的规则，而是用简单直接的互动，让陌生人之间三分钟熟络起来。wow窝窝炮网站正是这种精神的线上延伸：把线上的期待，变成线下的见面。</p>
+      </div>
+      <div class="about-grid">
+        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=70" alt="窝窝炮品牌团队成员在互动空间讨论玩法设计" width="900" height="720" loading="lazy">
+        <div>
+          <h3>窝窝炮的三件事</h3>
+          <ul class="check-list">
+            <li>轻规则：上手一分钟，不用背规则也能玩得尽兴。</li>
+            <li>强互动：每一次窝窝炮互动都需要两个人以上共同完成。</li>
+            <li>可带走：每场活动都会留下纪念徽章与专属玩法记录。</li>
+          </ul>
+          <p>从2019年第一场小型窝窝炮互动聚会开始，我们已经在36座城市建立了常态化的玩家站点。窝窝炮不是一场表演，而是一种可以被复制的相处方式——两个人在摊位前碰面，三句话之后就开始互相“放炮”式调侃，这就是窝窝炮最真实的样子。</p>
+          <p>品牌坚持“轻竞技、重陪伴”的设计理念，所有窝窝炮玩法都经过线下实测，保证参与门槛低、互动密度高、结束之后还想再来一局。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Play / features -->
+  <section class="section" id="play" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">玩法体验</span>
+        <h2>窝窝炮的四种打开方式</h2>
+        <p>无论你是第一次听说窝窝炮，还是已经混迹多个站点，总有一种玩法适合你。以下玩法均可在wow窝窝炮网站预约体验。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon">🎯</div>
+          <h3>窝窝炮快闪局</h3>
+          <p>30分钟一轮的轻竞技对局，2至6人即可开窝。玩家通过卡牌与反应挑战争夺“窝主”称号，节奏轻快，适合同事午休或朋友聚会。每周在场馆定时开放，名额有限。</p>
+        </article>
+        <article class="card accent-2">
+          <div class="icon">🤝</div>
+          <h3>双人默契炮</h3>
+          <p>专为陌生玩家设计的破冰玩法。两人一组，通过非语言提示完成窝窝炮挑战，失败也不会尴尬，反而更容易笑成一片。社区里无数“玩一次就成了朋友”的故事都从这里开始。</p>
+        </article>
+        <article class="card accent-3">
+          <div class="icon">🏙️</div>
+          <h3>城市窝窝炮巡游</h3>
+          <p>将窝窝炮站点散布在城市街区，玩家按路线打卡完成挑战，集齐徽章可兑换限定周边。巡游路线每季度更新，串联咖啡馆、书店与创意园区，边走边玩。</p>
+        </article>
+        <article class="card accent-3">
+          <div class="icon">🎪</div>
+          <h3>窝窝炮主题夜</h3>
+          <p>每月一场的主题夜活动，围绕节庆、音乐与城市文化展开。玩家可以自带窝窝炮道具参与共创，现场设自由挑战区与观战区，适合想要沉浸式体验的玩家。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🎓</div>
+          <h3>新手引导营</h3>
+          <p>为完全没接触过窝窝炮的朋友准备的入门场。由驻场引导员带玩，从认识道具到完成第一局挑战，全程约60分钟，结束后可获得新手徽章与玩法手册。</p>
+        </article>
+        <article class="card accent-2">
+          <div class="icon">🏆</div>
+          <h3>窝窝炮联赛</h3>
+          <p>面向进阶玩家的季度赛制。城市分站赛获胜者可进入区域总决赛，赛程与积分在wow窝窝炮网站实时更新，赛后还会发布选手专访与对局解析。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News / filter + search -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌资讯</span>
+        <h2>窝窝炮最新动态与玩家故事</h2>
+        <p>在这里追踪窝窝炮的每一次上新、每一场活动和每一个值得被记住的玩家瞬间。支持按标签筛选与关键词搜索。</p>
+      </div>
+      <div class="search-box">
+        <input type="search" id="newsSearch" placeholder="搜索窝窝炮资讯，例如：挑战赛、新手、周边" aria-label="搜索窝窝炮资讯">
+        <button class="btn" id="searchBtn">搜索</button>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="资讯标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="赛事">赛事</button>
+        <button class="chip" data-tag="新品">新品</button>
+        <button class="chip" data-tag="玩家故事">玩家故事</button>
+        <button class="chip" data-tag="城市">城市</button>
+      </div>
+      <div class="grid" id="newsGrid">
+        <article class="card news-card" data-tag="赛事" data-text="城市窝窝炮挑战赛 秋季总决赛 报名">
+          <span class="tag">赛事</span>
+          <h3>2026城市窝窝炮挑战赛秋季总决赛开启报名</h3>
+          <p>覆盖12座城市的秋季总决赛正式开放报名，参赛者需在wow窝窝炮网站完成站点认证。赛制沿用双败淘汰，冠军将获得年度窝窝炮荣誉徽章与限定道具组。</p>
+          <time datetime="2026-11-28">2026年11月28日</time>
+        </article>
+        <article class="card news-card" data-tag="新品" data-text="窝窝炮 便携套装 新品 发布">
+          <span class="tag">新品</span>
+          <h3>窝窝炮便携套装发布，两人出门就能开窝</h3>
+          <p>全新便携套装将核心道具压缩进一只掌心大小的收纳盒，附赠新手速查卡。适合露营、旅行与朋友聚会，已在官方站点与线上渠道同步上架。</p>
+          <time datetime="2026-11-20">2026年11月20日</time>
+        </article>
+        <article class="card news-card" data-tag="玩家故事" data-text="玩家故事 破冰 双人默契炮">
+          <span class="tag">玩家故事</span>
+          <h3>从双人默契炮到固定搭子，他们玩了一整年</h3>
+          <p>玩家小林与阿舟在去年的新手引导营认识，如今已是固定搭档，累计完成超过200局窝窝炮挑战。他们说，窝窝炮最迷人的地方是让人愿意主动开口。</p>
+          <time datetime="2026-11-12">2026年11月12日</time>
+        </article>
+        <article class="card news-card" data-tag="城市" data-text="城市 巡游路线 更新 街区">
+          <span class="tag">城市</span>
+          <h3>第四季度城市窝窝炮巡游路线更新</h3>
+          <p>本期路线串联老城区创意园与滨江步道，共设8个打卡点。玩家可在wow窝窝炮网站查看路线地图，集齐6枚徽章即可兑换季度限定贴纸。</p>
+          <time datetime="2026-11-05">2026年11月5日</time>
+        </article>
+        <article class="card news-card" data-tag="新品" data-text="窝窝炮 主题夜 限定道具 上新">
+          <span class="tag">新品</span>
+          <h3>主题夜限定道具上新，冬季配色抢先看</h3>
+          <p>冬季主题夜限定道具采用冷调配色，仅在现场活动与会员积分兑换渠道提供。设计团队表示，这次的颜色灵感来自冬夜里的城市灯光。</p>
+          <time datetime="2026-10-29">2026年10月29日</time>
+        </article>
+        <article class="card news-card" data-tag="赛事" data-text="窝窝炮联赛 积分 榜单 更新">
+          <span class="tag">赛事</span>
+          <h3>窝窝炮联赛积分榜更新，三支新队伍进入前十</h3>
+          <p>随着分站赛陆续收官，联赛积分榜出现明显变动。wow窝窝炮网站已同步更新榜单与选手数据，赛后专访栏目也将陆续上线。</p>
+          <time datetime="2026-10-18">2026年10月18日</time>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的窝窝炮资讯，换个关键词试试吧。</div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section class="section" id="community" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">玩家社区</span>
+        <h2>窝窝炮玩家说</h2>
+        <p>真实的玩家反馈是窝窝炮继续做下去的理由。点赞、收藏、展开评论，都能让你更接近这个社区。</p>
+      </div>
+
+      <div class="post">
+        <div class="post-head">
+          <div class="avatar" aria-hidden="true">柚</div>
+          <div>
+            <div class="name">柚子不加冰</div>
+            <div class="meta">杭州 · 双人默契炮常驻玩家</div>
+          </div>
+        </div>
+        <p>第一次去是被朋友硬拉着的，结果开局三分钟就笑到停不下来。窝窝炮的规则真的很轻，但互动感很强，结束之后还会想约下一场。现在我基本每周都去站点报到。</p>
+        <div class="post-actions">
+          <button class="pill-btn like-btn" data-count="128">👍 点赞 <span class="like-num">128</span></button>
+          <button class="pill-btn collect-btn">🔖 收藏</button>
+          <button class="pill-btn comment-toggle" aria-expanded="false">💬 展开评论</button>
+          <button class="pill-btn share-btn">🔗 复制链接</button>
+        </div>
+        <div class="comment-box">
+          <p>阿舟：同感，默契炮认识的朋友现在还在联系。</p>
+          <p>窝窝炮引导员小北：欢迎每周来玩，最近主题夜也快开始了。</p>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-head">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <div class="name">林间放炮人</div>
+            <div class="meta">成都 · 联赛积分选手</div>
+          </div>
+        </div>
+        <p>联赛节奏比快闪局紧凑不少，对反应和判断要求更高。wow窝窝炮网站上的对局解析很有帮助，能看到自己的决策问题在哪里。希望下一季能冲进区域总决赛。</p>
+        <div class="post-actions">
+          <button class="pill-btn like-btn" data-count="96">👍 点赞 <span class="like-num">96</span></button>
+          <button class="pill-btn collect-btn">🔖 收藏</button>
+          <button class="pill-btn comment-toggle" aria-expanded="false">💬 展开评论</button>
+          <button class="pill-btn share-btn">🔗 复制链接</button>
+        </div>
+        <div class="comment-box">
+          <p>小北：分站赛见，加油。</p>
+          <p>路人玩家：对局解析确实好用，看完思路清晰很多。</p>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-head">
+          <div class="avatar" aria-hidden="true">乔</div>
+          <div>
+            <div class="name">乔乔的周末</div>
+            <div class="meta">上海 · 城市巡游打卡爱好者</div>
+          </div>
+        </div>
+        <p>巡游路线真的很适合周末散步，一路走过去顺便把窝窝炮挑战做了。集齐徽章换到贴纸的那一刻还挺有成就感的，希望路线能再多一点。</p>
+        <div class="post-actions">
+          <button class="pill-btn like-btn" data-count="74">👍 点赞 <span class="like-num">74</span></button>
+          <button class="pill-btn collect-btn">🔖 收藏</button>
+          <button class="pill-btn comment-toggle" aria-expanded="false">💬 展开评论</button>
+          <button class="pill-btn share-btn">🔗 复制链接</button>
+        </div>
+        <div class="comment-box">
+          <p>站点志愿者：下一季度会增加滨江段的两个点位。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于窝窝炮，你可能想知道</h2>
+        <p>点击问题即可展开查看解答，更多细节可通过页面底部联系方式咨询。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">完全没玩过窝窝炮，可以参加吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>可以。窝窝炮的所有公开活动都设有新手引导环节，驻场引导员会先用五分钟讲解核心规则，再带你完成第一局。新手引导营是最适合第一次接触窝窝炮的入口。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">wow窝窝炮网站上的活动如何预约？<span class="plus">+</span></button>
+        <div class="faq-a"><p>在任意活动页面点击“预约体验”，填写昵称与联系电话即可完成预约。系统会在活动前一天发送提醒，如需取消请提前在预约记录中操作，方便其他玩家补位。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">窝窝炮适合什么年龄段的人玩？<span class="plus">+</span></button>
+        <div class="faq-a"><p>窝窝炮主打轻竞技与社交互动，主要面向16岁以上的年轻人群体。多数玩法以语言互动和反应挑战为主，未成年人参与需有监护人陪同，具体以各站点公告为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一个人去会不会很尴尬？<span class="plus">+</span></button>
+        <div class="faq-a"><p>不会。单人玩家会被安排进临时小组，双人默契炮和快闪局都专门为陌生玩家设计了破冰环节。社区里很多固定搭子最初都是一个人来的。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何成为窝窝炮的城市站点合作伙伴？<span class="plus">+</span></button>
+        <div class="faq-a"><p>我们欢迎咖啡馆、书店、创意空间等场地与我们共建窝窝炮站点。可通过页面底部的合作邮箱提交场地信息与基本情况，品牌团队会在五个工作日内回复。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>下一场窝窝炮，等你来开窝</h2>
+          <p>关注wow窝窝炮网站，第一时间获取活动名额、新品玩法与城市站点信息。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <button class="btn" id="joinBtn">立即预约体验</button>
+          <button class="btn ghost" id="copyBtn" style="background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.6);">复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>wow窝窝炮网站</h4>
+        <p>窝窝炮品牌官方线上平台，聚合潮玩互动玩法、城市活动资讯与玩家社区。把快乐窝在一起，是窝窝炮一直想做的事。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#about">关于窝窝炮</a>
+        <a href="#play">玩法体验</a>
+        <a href="#news">品牌资讯</a>
+        <a href="#community">玩家社区</a>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <a href="#play">新手引导营</a>
+        <a href="#play">窝窝炮联赛</a>
+        <a href="#news">城市巡游路线</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <p>合作邮箱：hello@wow-wowo.example</p>
+        <p>客服时间：每日 10:00 - 20:00</p>
+        <p>站点咨询：400-000-2026</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 wow窝窝炮网站 版权所有</span>
+      <span>窝窝炮 · 轻竞技 · 重陪伴</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "wow窝窝炮网站",
+  "alternateName": "窝窝炮",
+  "url": "https://www.wow-wowo.example",
+  "description": "wow窝窝炮网站是窝窝炮品牌官方平台，提供潮玩互动玩法、城市活动资讯与玩家社区服务。",
+  "foundingDate": "2019",
+  "email": "hello@wow-wowo.example",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "400-000-2026",
+    "contactType": "customer service",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- News filter + search ---------- */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var newsCards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('newsSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    newsCards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.getAttribute('data-tag') === activeTag;
+      var text = (card.getAttribute('data-text') || '').toLowerCase() + card.textContent.toLowerCase();
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      if(tagOk && qOk){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if((searchInput.value || '').trim() !== ''){
+      showToast('已按关键词筛选窝窝炮资讯');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- Like / Collect / Comment / Share ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.like-num');
+      var liked = btn.classList.toggle('active');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      num.textContent = liked ? base + 1 : base;
+      showToast(liked ? '感谢你的点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.collect-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('collected');
+      btn.textContent = on ? '🔖 已收藏' : '🔖 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.comment-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.post').querySelector('.comment-box');
+      var open = box.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '💬 收起评论' : '💬 展开评论';
+    });
+  });
+
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，分享给窝友吧');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- CTA buttons ---------- */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('预约通道已开放，请关注各站点活动公告');
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
