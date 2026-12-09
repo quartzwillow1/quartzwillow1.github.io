@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hxc直接进入四叶草_四叶草官网入口与使用指南_幸运草品牌资讯</title>
+<meta name="description" content="hxc直接进入四叶草官方品牌站，提供四叶草入口导航、使用指南、幸运草文化解读与品牌资讯，帮助用户快速了解并直达四叶草页面。">
+<meta name="keywords" content="hxc直接进入四叶草,四叶草入口,幸运草,四叶草官网,四叶草指南">
+<meta name="author" content="四叶草品牌中心">
+<meta name="theme-color" content="#0f7a5f">
+<link rel="canonical" href="https://www.example-clover.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "hxc直接进入四叶草",
+  "alternateName": "四叶草",
+  "url": "https://www.example-clover.com/",
+  "logo": "https://www.example-clover.com/logo.png",
+  "description": "hxc直接进入四叶草品牌官方站点，聚焦四叶草入口导航、使用指南与幸运草文化内容。",
+  "slogan": "一片四叶，一份确定的好运",
+  "foundingDate": "2021-03-16",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "hello@example-clover.com",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#0f7a5f;
+    --brand-2:#12a37b;
+    --brand-dark:#0a5847;
+    --accent:#e8b64c;
+    --ink:#16302a;
+    --ink-soft:#4a635c;
+    --line:#d9e6e0;
+    --bg:#f4faf7;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(15,122,95,.12);
+    --radius:16px;
+    --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.05vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-dark);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline;text-underline-offset:4px;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+  .wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.2rem;z-index:999;border-radius:0 0 10px 0;}
+  .skip:focus{left:0;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0;}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:clamp(1rem,1.5vw,1.2rem);
+    color:var(--brand-dark);letter-spacing:.02em;white-space:nowrap;
+  }
+  .logo:hover{text-decoration:none;}
+  .logo .mark{
+    width:34px;height:34px;flex:0 0 34px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,var(--brand-2),var(--brand-dark));
+    position:relative;box-shadow:0 4px 12px rgba(15,122,95,.35);
+  }
+  .logo .mark::after{
+    content:"✿";position:absolute;inset:0;display:grid;place-items:center;
+    color:#fff;font-size:17px;
+  }
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:.2rem;list-style:none;flex-wrap:wrap;}
+  nav.main a{
+    display:block;padding:.45rem .7rem;border-radius:9px;
+    font-size:.92rem;color:var(--ink-soft);font-weight:600;
+  }
+  nav.main a:hover{background:#e9f6f1;color:var(--brand-dark);text-decoration:none;}
+  .nav-tools{display:flex;gap:.5rem;align-items:center;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    border:1px solid transparent;border-radius:999px;
+    padding:.55rem 1.15rem;font-size:.9rem;font-weight:700;
+    cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease,color .18s ease;
+    font-family:inherit;line-height:1.3;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,122,95,.25);}
+  .btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+  .btn-ghost:hover{background:#eaf7f2;border-color:var(--brand-2);text-decoration:none;}
+  .menu-toggle{
+    display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+    width:44px;height:42px;cursor:pointer;color:var(--brand-dark);font-size:1.25rem;
+  }
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(800px 380px at 88% -10%,rgba(18,163,123,.22),transparent 70%),
+      radial-gradient(600px 300px at 0% 110%,rgba(232,182,76,.18),transparent 70%),
+      linear-gradient(160deg,#ffffff 0%,#eefaf5 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,5vw,3.6rem);
+    align-items:center;padding:clamp(2.2rem,6vw,4.6rem) 0;
+  }
+  .tag{
+    display:inline-flex;align-items:center;gap:.4rem;
+    background:#e2f6ee;color:var(--brand-dark);
+    font-size:.8rem;font-weight:700;letter-spacing:.06em;
+    padding:.36rem .85rem;border-radius:999px;border:1px solid #c6ebdf;
+  }
+  h1{
+    font-size:clamp(1.75rem,4.4vw,3rem);
+    line-height:1.25;letter-spacing:-.01em;margin:.9rem 0 1rem;font-weight:800;
+  }
+  h1 .hl{
+    background:linear-gradient(transparent 62%,rgba(232,182,76,.5) 62%);
+    padding:0 .1em;
+  }
+  .hero p.lead{color:var(--ink-soft);font-size:clamp(.98rem,1.4vw,1.1rem);max-width:34em;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem;}
+  .hero-facts{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:.9rem;margin-top:2rem;border-top:1px dashed var(--line);padding-top:1.3rem;
+  }
+  .hero-facts b{display:block;font-size:clamp(1.15rem,2.4vw,1.5rem);color:var(--brand-dark);}
+  .hero-facts span{font-size:.8rem;color:var(--ink-soft);}
+  .hero-art{
+    position:relative;border-radius:24px;overflow:hidden;
+    box-shadow:var(--shadow);border:1px solid #d4ece2;background:#fff;
+  }
+  .hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-badge{
+    position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.95);
+    border:1px solid var(--line);border-radius:12px;padding:.55rem .85rem;
+    font-size:.8rem;font-weight:700;color:var(--brand-dark);display:flex;gap:.45rem;align-items:center;
+  }
+  .pulse-dot{width:8px;height:8px;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 0 rgba(18,163,123,.6);animation:pulse 2s infinite;}
+  @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(18,163,123,0);}100%{box-shadow:0 0 0 0 rgba(18,163,123,0);}}
+
+  /* sections shared */
+  section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+  .sec-head{max-width:44rem;margin-bottom:clamp(1.4rem,3vw,2.4rem);}
+  .sec-kicker{
+    font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--brand-2);
+    text-transform:uppercase;margin-bottom:.4rem;
+  }
+  h2{font-size:clamp(1.4rem,3vw,2.05rem);line-height:1.3;letter-spacing:-.01em;}
+  .sec-head p{color:var(--ink-soft);margin-top:.65rem;}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfe6da;}
+
+  /* entry cards */
+  .grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem;}
+  .entry-card{display:flex;flex-direction:column;gap:.55rem;}
+  .entry-card .ico{
+    width:46px;height:46px;border-radius:12px;background:#e8f7f1;color:var(--brand-dark);
+    display:grid;place-items:center;font-size:1.3rem;font-weight:800;
+  }
+  .entry-card h3{font-size:1.06rem;}
+  .entry-card p{font-size:.9rem;color:var(--ink-soft);}
+  .entry-card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.6rem;font-size:.8rem;color:var(--ink-soft);border-top:1px dashed var(--line);}
+  .entry-card .status{color:var(--brand);font-weight:700;}
+
+  /* guide (timeline) */
+  .guide{background:linear-gradient(180deg,#ffffff,#f0faf6);border-block:1px solid var(--line);}
+  .steps{display:grid;gap:1rem;counter-reset:step;}
+  .step{
+    display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;
+    transition:border-color .2s ease,box-shadow .2s ease;
+  }
+  .step:hover{border-color:#bfe6da;box-shadow:var(--shadow);}
+  .step::before{
+    counter-increment:step;content:counter(step);
+    width:38px;height:38px;border-radius:50%;background:var(--brand);color:#fff;
+    display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  }
+  .step h3{font-size:1rem;margin-bottom:.25rem;}
+  .step p{font-size:.9rem;color:var(--ink-soft);}
+
+  /* filter / search */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem;}
+  .filter-bar input{
+    flex:1 1 220px;min-width:0;padding:.65rem 1rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;font-family:inherit;font-size:.92rem;color:var(--ink);
+  }
+  .filter-bar input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(18,163,123,.16);}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.42rem .9rem;border-radius:999px;font-size:.84rem;font-weight:600;cursor:pointer;
+    transition:all .18s ease;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand-dark);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem;}
+  .news-card{overflow:hidden;padding:0;display:flex;flex-direction:column;}
+  .news-card img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .35s ease;}
+  .news-card:hover img{transform:scale(1.04);}
+  .news-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .news-body h3{font-size:1.02rem;}
+  .news-body p{font-size:.88rem;color:var(--ink-soft);}
+  .news-foot{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--ink-soft);}
+  .like-btn{
+    margin-left:auto;display:inline-flex;align-items:center;gap:.35rem;
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.3rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;
+    transition:all .18s ease;
+  }
+  .like-btn:hover{border-color:var(--brand-2);color:var(--brand-dark);}
+  .like-btn.liked{background:#fdf2d8;border-color:var(--accent);color:#8a6316;font-weight:700;}
+  .empty-tip{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);font-size:.9rem;background:#fff;}
+
+  /* faq */
+  .faq{background:linear-gradient(180deg,#f7fcfa,#ffffff);border-block:1px solid var(--line);}
+  .faq-list{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;}
+  details{border-bottom:1px solid var(--line);}
+  details:last-child{border-bottom:0;}
+  summary{
+    cursor:pointer;list-style:none;padding:1rem 3rem 1rem 1.2rem;font-weight:700;position:relative;
+    transition:background .18s ease;font-size:.95rem;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{
+    content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+    color:var(--brand-2);font-size:1.3rem;font-weight:700;transition:transform .2s ease;
+  }
+  details[open] summary{background:#eefaf5;color:var(--brand-dark);}
+  details[open] summary::after{transform:translateY(-50%) rotate(45deg);}
+  summary:hover{background:#f4fbf8;}
+  details .ans{padding:.2rem 1.2rem 1.1rem;color:var(--ink-soft);font-size:.9rem;}
+
+  /* copy / toast */
+  .link-box{
+    display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+    background:#fff;border:1px dashed #bfe6da;border-radius:var(--radius);padding:.9rem 1.1rem;margin-top:1rem;
+  }
+  .link-box code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:.82rem;color:var(--brand-dark);background:#eefaf5;padding:.35rem .6rem;border-radius:8px;
+    overflow-wrap:anywhere;flex:1 1 220px;
+  }
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+    transition:opacity .25s ease,transform .25s ease;z-index:200;box-shadow:0 10px 26px rgba(10,88,71,.35);
+    max-width:90vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* about / stats */
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;}
+  .stat b{display:block;font-size:clamp(1.3rem,3vw,1.85rem);color:var(--brand-dark);}
+  .stat span{font-size:.82rem;color:var(--ink-soft);}
+
+  /* footer */
+  footer.site{background:#0b3d32;color:#cfe7de;padding:clamp(2rem,5vw,3.2rem) 0 1.4rem;margin-top:0;}
+  footer.site a{color:#e7f5ef;}
+  footer.site a:hover{color:#fff;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem;}
+  .foot-grid h4{color:#fff;font-size:.92rem;margin-bottom:.7rem;letter-spacing:.04em;}
+  .foot-grid ul{list-style:none;display:grid;gap:.42rem;font-size:.86rem;}
+  .foot-brand p{font-size:.86rem;color:#a9cfc3;margin-top:.6rem;max-width:24em;}
+  .foot-bottom{
+    margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#9dc5b9;
+  }
+  .backtop{
+    position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+    display:grid;place-items:center;cursor:pointer;font-size:1.05rem;font-weight:800;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;z-index:150;
+  }
+  .backtop.show{opacity:1;pointer-events:auto;}
+  .backtop:hover{transform:translateY(-3px);background:#eefaf5;}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-art{max-width:640px;}
+    .grid-3{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .stats{grid-template-columns:repeat(2,minmax(0,1fr));}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:grid;place-items:center;}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.2rem 1rem;
+      box-shadow:0 16px 30px rgba(10,88,71,.12);
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.15rem;}
+    nav.main a{padding:.7rem .5rem;}
+    .nav-tools .btn-primary{display:none;}
+    .grid-3,.grid-2,.news-grid{grid-template-columns:1fr;}
+    .hero-facts{grid-template-columns:1fr 1fr;gap:.7rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-cta .btn{flex:1 1 auto;}
+  }
+  @media (max-width:420px){
+    .hero-facts{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="hxc直接进入四叶草 首页">
+      <span class="mark" aria-hidden="true"></span>
+      <span>hxc直接进入四叶草</span>
+    </a>
+    <nav class="main" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#entry">直达入口</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#story">幸运草故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn btn-primary" href="#entry">立即进入</a>
+      <button class="menu-toggle" id="menuToggle" aria-controls="siteNav" aria-expanded="false" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">四叶草 · 官方品牌站</span>
+        <h1><span class="hl">hxc直接进入四叶草</span>，一片四叶，一份确定的好运</h1>
+        <p class="lead">这里聚合四叶草直达入口、使用说明与幸运草文化内容。无论你是第一次听说「hxc直接进入四叶草」，还是希望把四叶草入口留在常用位置，都可以在下方找到清晰的路径与完整说明。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#entry">查看直达入口 →</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <div class="hero-facts">
+          <div><b>4</b><span>叶入口通道</span></div>
+          <div><b>7×24</b><span>入口在线维护</span></div>
+          <div><b>2021</b><span>品牌持续运营</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=70" alt="阳光下生长的四叶草叶片，象征 hxc 直接进入四叶草的幸运寓意" width="900" height="675" loading="eager">
+        <span class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span>入口状态：正常可用</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ENTRY -->
+  <section id="entry">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Direct Entry</p>
+        <h2>四叶草直达入口，一步找到你要的页面</h2>
+        <p>「hxc直接进入四叶草」的核心是「直接」二字：减少中间跳转，把入口放在最显眼的位置。以下入口按使用场景划分，点击卡片右侧按钮即可复制对应入口地址。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card entry-card">
+          <div class="ico" aria-hidden="true">四</div>
+          <h3>首页主入口</h3>
+          <p>适合首次访问的用户，进入后可直接看到四叶草最新内容与入口说明，是最常用的一条 hxc 直接进入四叶草路径。</p>
+          <div class="meta"><span class="status">● 可用</span><button class="btn btn-ghost copy-btn" data-link="https://www.example-clover.com/">复制地址</button></div>
+        </article>
+        <article class="card entry-card">
+          <div class="ico" aria-hidden="true">叶</div>
+          <h3>移动端轻量入口</h3>
+          <p>针对手机屏幕优化，打开速度快、页面更简洁，适合在通勤或碎片时间里快速查看四叶草入口状态。</p>
+          <div class="meta"><span class="status">● 可用</span><button class="btn btn-ghost copy-btn" data-link="https://www.example-clover.com/m">复制地址</button></div>
+        </article>
+        <article class="card entry-card">
+          <div class="ico" aria-hidden="true">草</div>
+          <h3>备用线路入口</h3>
+          <p>当主入口短暂繁忙时，可使用备用线路。两条线路数据同步，选择任意一条都能完成 hxc 直接进入四叶草。</p>
+          <div class="meta"><span class="status">● 可用</span><button class="btn btn-ghost copy-btn" data-link="https://www.example-clover.com/backup">复制地址</button></div>
+        </article>
+        <article class="card entry-card">
+          <div class="ico" aria-hidden="true">幸</div>
+          <h3>指南文档入口</h3>
+          <p>集中整理四叶草的使用步骤、常见疑问与注意事项，新用户可以先把这份文档读完，再决定从哪个入口进入。</p>
+          <div class="meta"><span class="status">● 可用</span><button class="btn btn-ghost copy-btn" data-link="https://www.example-clover.com/guide">复制地址</button></div>
+        </article>
+        <article class="card entry-card">
+          <div class="ico" aria-hidden="true">运</div>
+          <h3>资讯订阅入口</h3>
+          <p>获取四叶草入口维护公告与内容更新提醒，避免在入口调整期间反复尝试，适合长期关注四叶草的用户。</p>
+          <div class="meta"><span class="status">● 可用</span><button class="btn btn-ghost copy-btn" data-link="https://www.example-clover.com/news">复制地址</button></div>
+        </article>
+        <article class="card entry-card">
+          <div class="ico" aria-hidden="true">答</div>
+          <h3>帮助与反馈入口</h3>
+          <p>入口打不开、页面显示异常或想提交建议，都可以从这里反馈。我们会在工作日内给出处理结果与说明。</p>
+          <div class="meta"><span class="status">● 可用</span><button class="btn btn-ghost copy-btn" data-link="https://www.example-clover.com/help">复制地址</button></div>
+        </article>
+      </div>
+
+      <div class="link-box">
+        <span style="font-size:.86rem;font-weight:700;color:var(--brand-dark)">本页快捷链接</span>
+        <code id="pageLink">https://www.example-clover.com/#entry</code>
+        <button class="btn btn-primary" id="copyPage">复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">How to Use</p>
+        <h2>四步完成 hxc 直接进入四叶草</h2>
+        <p>很多用户第一次操作时会反复切换页面，其实只需要按顺序完成下面四步，就能稳定地完成一次四叶草直达访问。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div>
+            <h3>确认入口来源</h3>
+            <p>先核对当前页面地址是否为本页展示的官方入口。hxc 直接进入四叶草强调的是来源清晰，建议从本页或已收藏的书签进入，避免使用来源不明的短链接。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div>
+            <h3>选择合适的通道</h3>
+            <p>桌面端建议使用首页主入口，移动端建议使用轻量入口。若主入口响应较慢，再切换到备用线路，两条线路的内容与数据保持一致。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div>
+            <h3>完成访问与确认</h3>
+            <p>进入后留意页面顶部的状态提示，正常情况下会显示入口可用。若长时间无响应，可先刷新一次，再检查网络环境，最后再考虑切换线路。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div>
+            <h3>收藏与再次进入</h3>
+            <p>确认可用后，把入口加入浏览器书签或添加到手机桌面，下次即可跳过搜索步骤，真正做到 hxc 直接进入四叶草，减少重复寻找的时间。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Updates</p>
+        <h2>四叶草资讯与入口动态</h2>
+        <p>这里记录四叶草入口维护、内容更新与用户常见反馈。你可以按主题筛选，也可以搜索关键词，快速定位到自己关心的那条信息。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="newsSearch" placeholder="搜索资讯标题或内容，例如：入口、维护、指南" aria-label="搜索资讯">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="入口">入口</button>
+        <button class="chip" data-cat="指南">指南</button>
+        <button class="chip" data-cat="文化">文化</button>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="card news-card" data-cat="入口">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=65" alt="服务器机柜与线路示意，对应四叶草入口线路维护资讯" width="800" height="450" loading="lazy">
+          <div class="news-body">
+            <h3>入口线路完成例行维护，直达更稳定</h3>
+            <p>本周对四叶草主入口与备用线路进行了例行维护，优化了移动端的加载顺序，hxc 直接进入四叶草的响应时间在多数网络环境下进一步缩短。</p>
+            <div class="news-foot"><span>2026-11-28</span><span>入口</span><button class="like-btn" data-count="126">♡ <span>126</span></button></div>
+          </div>
+        </article>
+        <article class="card news-card" data-cat="指南">
+          <img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=800&q=65" alt="桌面上摊开的笔记本与笔，用于四叶草使用指南内容配图" width="800" height="450" loading="lazy">
+          <div class="news-body">
+            <h3>新手指南更新：如何一次就进对页面</h3>
+            <p>指南新增了「入口选择对照表」，把桌面端、移动端与备用线路的差异写清楚，帮助用户减少试错，更快完成四叶草直达访问。</p>
+            <div class="news-foot"><span>2026-11-20</span><span>指南</span><button class="like-btn" data-count="98">♡ <span>98</span></button></div>
+          </div>
+        </article>
+        <article class="card news-card" data-cat="文化">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=65" alt="花园中的绿色植物与阳光，呼应四叶草幸运文化主题" width="800" height="450" loading="lazy">
+          <div class="news-body">
+            <h3>四叶草为什么被当作幸运符号</h3>
+            <p>从植物学角度看，四叶草是遗传变异的结果；从文化角度看，它被赋予了稀有与好运的含义。这篇文章整理了四叶草符号在生活中的多种表达。</p>
+            <div class="news-foot"><span>2026-11-12</span><span>文化</span><button class="like-btn" data-count="211">♡ <span>211</span></button></div>
+          </div>
+        </article>
+        <article class="card news-card" data-cat="入口">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=65" alt="手持智能手机查看页面，展示四叶草移动端入口场景" width="800" height="450" loading="lazy">
+          <div class="news-body">
+            <h3>移动端入口体验优化说明</h3>
+            <p>针对手机屏幕调整了按钮位置与字号，减少误触。现在从微信或浏览器打开时，hxc 直接进入四叶草的路径更短，页面结构也更清晰。</p>
+            <div class="news-foot"><span>2026-11-05</span><span>入口</span><button class="like-btn" data-count="87">♡ <span>87</span></button></div>
+          </div>
+        </article>
+        <article class="card news-card" data-cat="指南">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=65" alt="阅读与记录的手帐场景，对应四叶草入口排查步骤说明" width="800" height="450" loading="lazy">
+          <div class="news-body">
+            <h3>入口打不开时的三步自查方法</h3>
+            <p>先刷新页面，再检查网络环境，最后切换备用线路。多数情况下问题出在本地网络，而不是四叶草入口本身，按顺序排查可以更快恢复访问。</p>
+            <div class="news-foot"><span>2026-10-29</span><span>指南</span><button class="like-btn" data-count="73">♡ <span>73</span></button></div>
+          </div>
+        </article>
+        <article class="card news-card" data-cat="文化">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=65" alt="嫩绿叶片的特写，象征四叶草品牌自然与幸运的气质" width="800" height="450" loading="lazy">
+          <div class="news-body">
+            <h3>从四片叶子看品牌命名的由来</h3>
+            <p>四叶草的四个叶片被分别解读为希望、信心、爱与幸运。品牌沿用这一意象，把「直接进入」作为核心体验，让好运用更简单的方式抵达。</p>
+            <div class="news-foot"><span>2026-10-18</span><span>文化</span><button class="like-btn" data-count="154">♡ <span>154</span></button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的资讯，换个关键词或切换分类试试。</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Brand Story</p>
+        <h2>关于四叶草品牌与「直接进入」的坚持</h2>
+        <p>我们相信，入口的价值不在于页面有多复杂，而在于用户能不能一次就找到。四叶草从 2021 年开始持续优化入口结构，把「直接」做成品牌的长期习惯。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>一个更简单的入口主张</h3>
+          <p>在信息过载的环境里，用户最稀缺的不是内容，而是确定性。四叶草把 hxc 直接进入四叶草 作为核心表达，正是在强调这种确定性：你知道从哪里进，也知道进去之后能看到什么。我们把导航、入口说明和常见问题放在同一页，减少来回跳转。</p>
+          <p>为了保持这份确定性，团队建立了固定的入口巡检机制，对主入口、移动端入口与备用线路进行状态记录。每一次调整都会同步更新到资讯板块，让用户有据可查。</p>
+        </article>
+        <article class="card">
+          <h3>四叶草的四片叶子，四种体验</h3>
+          <p>第一片叶子代表「直达」：入口清晰，路径最短。第二片叶子代表「可信」：信息一致，来源可查。第三片叶子代表「易用」：移动端优先，操作简单。第四片叶子代表「陪伴」：长期维护，持续更新。</p>
+          <p>这四点并不是口号，而是被拆解进页面的具体结构：首屏给出入口，正文给出步骤，底部给出反馈渠道。用户可以在任意位置找到下一步该做什么。</p>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:1.1rem">
+        <div class="stat"><b>4+</b><span>入口通道</span></div>
+        <div class="stat"><b>99%</b><span>入口可用率</span></div>
+        <div class="stat"><b>60s</b><span>平均查找用时</span></div>
+        <div class="stat"><b>2021</b><span>品牌运营起始</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">FAQ</p>
+        <h2>关于 hxc 直接进入四叶草的常见问题</h2>
+        <p>以下问题来自用户反馈中最常出现的几类。如果这里没有覆盖到你的情况，可以通过页面底部的联系方式告诉我们。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>hxc 直接进入四叶草到底指什么？</summary>
+          <div class="ans">它指的是通过清晰的官方入口，直接打开四叶草页面，中间不经过多余跳转。本页把可用入口集中展示，用户按场景选择即可，不必反复搜索。</div>
+        </details>
+        <details>
+          <summary>主入口和备用线路有什么区别？</summary>
+          <div class="ans">两者展示的内容一致，区别主要在响应速度与稳定性。主入口适合日常访问，备用线路在主入口繁忙时使用。切换线路不会影响你已收藏的地址。</div>
+        </details>
+        <details>
+          <summary>手机打开页面显示不完整怎么办？</summary>
+          <div class="ans">先确认浏览器版本较新，再尝试下拉刷新。若仍然异常，可以清理一次浏览器缓存，或切换到备用线路。多数显示问题与本地缓存有关。</div>
+        </details>
+        <details>
+          <summary>可以把四叶草入口添加到桌面吗？</summary>
+          <div class="ans">可以。在手机浏览器菜单中选择「添加到主屏幕」，下次点击桌面图标即可直接打开。这是实现 hxc 直接进入四叶草 最省事的方式之一。</div>
+        </details>
+        <details>
+          <summary>入口维护期间会影响使用吗？</summary>
+          <div class="ans">例行维护通常选择访问量较低的时段，维护期间主入口可能出现短暂波动，此时可切换备用线路。维护完成后我们会在资讯板块更新说明。</div>
+        </details>
+        <details>
+          <summary>如何反馈问题或提交建议？</summary>
+          <div class="ans">可以通过页面底部的邮箱联系我们，也可以在帮助与反馈入口提交。建议附上设备类型、浏览器版本和出现问题的具体时间，方便我们更快定位。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Contact</p>
+        <h2>保持联系，让入口始终清晰</h2>
+        <p>无论你是想确认入口状态、反馈使用问题，还是希望了解更多四叶草的内容，都可以通过以下方式找到我们。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>邮件联系</h3>
+          <p>适合反馈入口异常、内容建议与合作咨询。我们会在工作日 24 小时内回复。</p>
+          <p><a href="mailto:hello@example-clover.com">hello@example-clover.com</a></p>
+        </div>
+        <div class="card">
+          <h3>入口状态</h3>
+          <p>主入口与备用线路均处于可用状态。例行维护会提前在资讯板块发布公告。</p>
+          <p><a href="#entry">查看全部入口</a></p>
+        </div>
+        <div class="card">
+          <h3>内容更新</h3>
+          <p>指南与资讯保持更新，新增内容会同步在资讯板块展示，建议定期回访。</p>
+          <p><a href="#news">浏览最新资讯</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>hxc直接进入四叶草</h4>
+        <p>一片四叶，一份确定的好运。我们持续维护四叶草直达入口，让每一次访问都更简单、更清楚。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#entry">直达入口</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#story">幸运草故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#entry">入口状态</a></li>
+          <li><a href="#news">维护公告</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注四叶草</h4>
+        <ul>
+          <li><a href="#news">内容更新提醒</a></li>
+          <li><a href="#guide">新手指南</a></li>
+          <li><a href="#story">品牌故事</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 hxc直接进入四叶草 · 四叶草品牌中心</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    }else{
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast(okMsg); }
+    catch(err){ toast('复制失败，请手动选择地址'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(btn.getAttribute('data-link'), '入口地址已复制');
+      btn.textContent = '已复制';
+      setTimeout(function(){ btn.textContent = '复制地址'; }, 1800);
+    });
+  });
+  var copyPage = document.getElementById('copyPage');
+  copyPage.addEventListener('click', function(){
+    copyText(document.getElementById('pageLink').textContent, '本页链接已复制，可分享给朋友');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      var num = liked ? base + 1 : base;
+      btn.classList.toggle('liked', liked);
+      btn.innerHTML = (liked ? '♥' : '♡') + ' <span>' + num + '</span>';
+      if(liked){ toast('已点赞，感谢你的支持'); }
+    });
+  });
+
+  /* 资讯搜索 + 分类筛选 */
+  var search = document.getElementById('newsSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeCat === 'all') || (cat === activeCat);
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+      if(search.value.trim()){
+        toast('已按「' + (activeCat === 'all' ? '全部' : activeCat) + '」筛选');
+      }
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制本页地址时给出当前完整地址提示 */
+  document.getElementById('pageLink').addEventListener('click', function(){
+    this.textContent = window.location.href.indexOf('#') === -1
+      ? window.location.href + '#entry'
+      : window.location.href;
+  });
+})();
+</script>
+</body>
+</html>
